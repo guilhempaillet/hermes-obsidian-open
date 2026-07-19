@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'none'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    >
+    <meta name="referrer" content="no-referrer">
+    <title>Open in Obsidian</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">◈</div>
+      <h1>Open in Obsidian</h1>
+      <p id="status">Checking this private vault link…</p>
+      <button id="open" type="button" hidden>Open note</button>
+      <p class="detail">The note path stays in the URL fragment and is never sent to this site.</p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
